@@ -11,7 +11,7 @@ public class RegistroNotas {
 
         // --- VALIDACIÓN DE NÚMERO DE ASIGNATURAS ---
 
-        // Pedir num asiganturas
+        // Pedir num asignaturas
         do {
             System.out.print("Introduce el número de asignaturas (entre 1 y 10): ");
 
@@ -89,13 +89,11 @@ public class RegistroNotas {
         System.out.println(); // Salto de línea estético
 
         // Mostrar cálculos
-        // Usamos printf para redondear la media a 2 decimales si fuera necesario,
         // o simplemente println si queremos ver todos los decimales.
         System.out.println("Nota media: " + media);
         System.out.println("Asignaturas suspensas: " + contadorSuspensos);
 
         // Determinar si aprobó el curso
-        // Criterio: Se aprueba si la media es >= 5.0 (independientemente de los suspensos individuales en este ejemplo simple)
         if (media >= 5.0) {
             System.out.println("Resultado final: APROBADO");
         } else {
